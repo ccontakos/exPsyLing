@@ -3,10 +3,10 @@ name = "portfolio"
 bundle = "https://relay.fullyjustified.net/default_bundle_v33.tar"
 
 [[output]]
-name = "default"
+name = "portfolio"
 type = "pdf"
 inputs = [
-    "_preamble.tex",
-    "index.tex",
-    "_postamble.tex",
+  "_preamble.tex",
+  "index.tex",
+  "_postamble.tex",
 ]
